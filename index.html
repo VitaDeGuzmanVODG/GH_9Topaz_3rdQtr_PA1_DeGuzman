@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- saved from url=(0060)file:///Users/vitadg/Desktop/ICT%202526/3rd%20qtr/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>History in Javascript</title>
+  <style>
+    /* box */
+    .box {
+      border: 1px solid #000000;
+      padding: 20px;
+      padding-left: 30px;
+      padding-right: 30px;
+      box-sizing: border-box;
+      background: rgb(215, 234, 250);
+      margin: 30px;
+      margin-left: 70px;
+      margin-right: 70px;
+    }
+
+    
+    .box .text {
+      white-space: normal;        
+      overflow-wrap: anywhere;
+      hyphens: auto;             
+      margin: 10px 0;
+      font-size: large;
+      text-align: center;
+    }
+
+  
+    .title {
+      font-size: 35px; 
+      font-style: italic;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body style="background-color: rgb(69, 92, 242);">
+  <div class="box" role="region" aria-label="Text box">
+    <div id="output" class="title">History of JavaScript</div>       <!-- title -->
+    <div id="output2" class="text">JavaScript is a programming language and core technology of the Web, alongside HTML and CSS. It was created by Brendan Eich in 1995. As of 2025, the overwhelming majority of websites uses JavaScript for client side webpage behavior. Web browsers have a dedicated JavaScript engine that executes the client code.</div>       <!-- intro -->
+    <div id="output3" class="text">In May 1995, Brendan Eich created JavaScript, a programming language, in just ten days. Initially developed to enhance interactivity on websites, it was designed to add dynamic features to static HTML pages, primarily for client-side development.</div>       <!-- history -->
+    <div id="output4" class="text">In 1995 Netscape Communications Corporation needed a way to make web pages more interactive and dynamic. Brendan Eich was hired by Netscape to develop a new scripting language for this purpose. The language was initially called Mocha and later changed to LiveScript.</div>
+  </div>
+
+  <script>
+    let title = 'History of JavaScript';
+    let intro = 'JavaScript is a programming language and core technology of the Web, alongside HTML and CSS. It was created by Brendan Eich in 1995. As of 2025, the overwhelming majority of websites uses JavaScript for client side webpage behavior. Web browsers have a dedicated JavaScript engine that executes the client code.';
+    let hist = 'In May 1995, Brendan Eich created JavaScript, a programming language, in just ten days. Initially developed to enhance interactivity on websites, it was designed to add dynamic features to static HTML pages, primarily for client-side development.';
+    let hist2 = 'In 1995 Netscape Communications Corporation needed a way to make web pages more interactive and dynamic. Brendan Eich was hired by Netscape to develop a new scripting language for this purpose. The language was initially called Mocha and later changed to LiveScript.'
+    
+   let hist3 = 'In December 1995, LiveScript was renamed JavaScript, partly to capitalize on the growing popularity of the programming language Java. JavaScript was designed to be lightweight, interpreted, and primarily used for client-side scripting to manipulate web page elements in real-time.'
+    
+    let hist4 = 'The language was quickly integrated into Netscape Navigator, the leading browser of the time, marking the beginning of JavaScript’s role in web development.'
+
+    console.log('W3Schools.com. (n.d.). https://www.w3schools.com/js/js_history.asp#:~:text=JavaScript%20/%20ECMAScript,ES5')
+    document.getElementById('output').innerHTML = title;
+    document.getElementById('output2').innerHTML = intro;
+    document.getElementById('output3').innerHTML = hist;
+    document.getElementById('output4').innerHTML = hist2;
+  </script>
+
+</body></html>
